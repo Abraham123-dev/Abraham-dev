@@ -41,13 +41,16 @@ export function Bio() {
             <FadeIn delay={0.5}>
               <div className="flex flex-col gap-8 md:gap-10 lg:gap-12 text-base sm:text-lg md:text-xl text-muted leading-relaxed text-balance font-light">
                 <p>
-                  I'm a Software Engineer focused on frontend development with over a year of experience building web products that scale. I work with product teams to deliver real value — partnering with backend developers, using APIs effectively, and making sure every solution actually solves a problem.
+                  I'm a Software Engineer focused on frontend development, with over a year of experience building and shipping web products. I mainly work with React, Next.js, and TypeScript, and I enjoy turning ideas into products that people can actually use.
                 </p>
                 <p>
-                  I've built platforms like ticketing systems at Axile using React, Next.js, and TypeScript. I also have experience in usability testing and QA — evaluating digital products for accessibility, identifying bugs, and providing feedback that improves user experience. I don't just write code — I solve problems. Whether it's architecting clean frontends, managing complex state, integrating APIs, or thinking through how a system should scale, I think carefully about every decision. I build reusable components, systems that grow with your needs, and solutions that work for both users and product goals.
+                  I've worked on real products across ticketing, AI, payments, and education. At Axile, I worked on a ticketing platform using React, Next.js, and TypeScript, contributing to a product that went on to generate revenue. I've also built Voxy, an agentic AI employee for businesses, Axis, payment infrastructure for AI agents, and Braudle, an AI-powered learning platform.
                 </p>
                 <p>
-                  I'm currently building BRAUDLE — an AI-powered personal tutor web app — while deepening my skills in Backend Development and AI Engineering to become a more complete engineer. I want to build end-to-end solutions that make a real difference for the teams and products I work with.
+                  I enjoy working through problems beyond just writing code — from building responsive interfaces and reusable components to integrating APIs and figuring out how a feature should work from the user's perspective. I care about writing clean, maintainable code and building things that are useful, not just technically impressive.
+                </p>
+                <p>
+                  I'm currently deepening my skills in backend development and AI engineering because I want to become a more complete engineer and eventually build products across the stack.
                 </p>
               </div>
             </FadeIn>

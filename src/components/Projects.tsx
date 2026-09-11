@@ -2,11 +2,12 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { FadeIn } from "./FadeIn";
 import { PageTransition } from "./PageTransition";
+import axisImg from "../assets/axis.png";
 import voxyImg from "../assets/voxy.png";
+import braudleImg from "../assets/braudle.png";
 import cdssImg from "../assets/CDSS.png";
 import adaImg from "../assets/ada.png";
 import tictactoeImg from "../assets/tictactoe.png";
-import braudleImg from "../assets/braudle.png";
 
 
 interface Project {
@@ -26,22 +27,44 @@ interface Project {
 
 const projects: Project[] = [
   {
+    title: "Axis",
+    category: "Payment Infrastructure for AI Agents",
+    roles: ["Frontend Engineering", "UI Architecture", "API Integration"],
+    type: "AI Payment Infrastructure",
+    description: "An authorization layer that enables autonomous AI agents to spend money while enforcing strict transaction limits, budgets, merchant allowlists, and real-time audit trails. Collaborated with the backend team to build the frontend experience, creating polished, intuitive user interfaces for configuring spending policies, managing agent authorizations, and visualizing transaction streams.",
+    stack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "API Integration"],
+    link: "https://useaxis.onrender.com",
+    github: undefined,
+    image: axisImg
+  },
+  {
     title: "Voxy",
-    category: "Full Stack AI",
-    roles: ["Dashboard Architecture", "API Orchestration", "State Management"],
-    type: "Web App",
-    description: "Collaborated with a team to architect a high-performance business dashboard for a multilingual AI voice assistant. My focus was on solving complex server-state synchronization issues by integrating TanStack Query, and engineering seamless communication layers between the frontend and AI-driven backend APIs to help small businesses automate customer support across voice and text.",
-    stack: ["Next.js", "JavaScript", "Supabase", "TanStack Query", "AI Integration"],
-    link: "https://voxyvoice.vercel.app/",
+    category: "Agentic AI / Business Operations",
+    roles: ["Frontend Engineering", "Dashboard Architecture", "State Management"],
+    type: "Agentic AI Employee",
+    description: "An Agentic AI employee built for businesses to automate customer support, sales, taking orders, and operations across voice and text. Built the frontend application in collaboration with the backend team, engineering the business dashboard, managing complex server-state synchronization with TanStack Query, and implementing reliable API communication layers with the underlying agentic AI systems.",
+    stack: ["Next.js", "TypeScript", "React", "Tailwind CSS", "TanStack Query", "AI Integration"],
+    link: "https://voxyvoice.vercel.app",
     github: undefined,
     image: voxyImg
+  },
+  {
+    title: "BRAUDLE",
+    category: "AI Education & Reasoning Platform",
+    roles: ["Solo Developer", "Full Stack Development", "AI Integration"],
+    type: "AI Learning Platform",
+    description: "An AI-powered learning platform built to help students master challenging concepts and systematically improve their reasoning skills. Built as a solo developer across both frontend and backend—implementing asynchronous document processing pipelines with Redis background worker queues, LLM integrations, and interactive student learning interfaces.",
+    stack: ["Next.js", "TypeScript", "React", "Node.js", "Express", "MongoDB", "Redis", "AI Integration"],
+    isOngoing: true,
+    link: "https://braudle.vercel.app",
+    image: braudleImg
   },
   {
     title: "CDSS",
     category: "HealthTech / SaaS",
     roles: ["Dashboard Engineering", "System Architecture", "State Management"],
-    type: "Medical System",
-    description: "As part of a collaborative effort, I engineered a Clinical Decision Support System (CDSS) currently deployed at a clinic in OAU. I architected a comprehensive admin dashboard that enables healthcare providers to deliver personalized, evidence-based recommendations, integrated MongoDB/Mongoose for complex patient data modeling, and utilized Zustand for high-performance state management within clinical workflows.",
+    type: "Clinical System",
+    description: "As part of a collaborative effort, I engineered a Clinical Decision Support System (CDSS) deployed at a clinic in OAU. I architected a comprehensive admin dashboard that enables healthcare providers to deliver personalized, evidence-based recommendations, integrated MongoDB/Mongoose for complex patient data modeling, and utilized Zustand for high-performance state management within clinical workflows.",
     stack: ["Next.js", "MongoDB", "Zustand", "Tailwind CSS", "Cloudinary"],
     link: "https://cdss.samkiel.dev",
     github: "https://github.com/Abraham123-dev/CDSS",
@@ -66,19 +89,8 @@ const projects: Project[] = [
     description: "Engineered a unique web-based Tic Tac Toe game, introducing a custom rule set that challenges traditional gameplay. I developed a smart, adaptive AI logic designed to dynamically strategize and respond to the game's novel mechanics, providing a challenging and engaging experience for players.",
     stack: ["React", "JavaScript", "AI Logic", "Game Development"],
     link: "https://tic-tac-toe-ruby-alpha.vercel.app/",
-    github: undefined, // Add your GitHub link here if available
+    github: undefined,
     image: tictactoeImg
-  },
-  {
-    title: "BRAUDLE",
-    category: "Ongoing / AI Education",
-    roles: ["Sole Developer", "AI Architecture", "Full Stack Development"],
-    type: "Personal AI Tutor",
-    description: "The AI tutor that doesn't just give you answers — it actually teaches you how to master the concepts. As the sole developer, I architected the full system, implementing robust background jobs and worker queuing with Redis to handle intensive AI document processing asynchronously. This ensures a fluid, non-blocking experience while it helps students master any subject 3x more efficiently by finding where their logic breaks and fixing it.",
-    stack: ["Next.js", "TypeScript", "Node.js", "Express", "MongoDB", "Redis", "Docker", "AI Integration"],
-    isOngoing: true,
-    link: "https://braudle.vercel.app",
-    image: braudleImg
   },
 ];
 
