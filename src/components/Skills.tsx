@@ -3,32 +3,28 @@ import { PageTransition } from "./PageTransition";
 
 const skillGroups = [
   {
-    title: "Front-End",
-    skills: ["React", "Next.js", "JavaScript", "TypeScript", "Tailwind CSS"]
-  },
-  {
-    title: "Animation",
-    skills: ["Framer Motion", "GSAP", "CSS Transitions", "WebGL"]
+    title: "AI Systems",
+    skills: ["Groq", "RAG & Retrieval", "AI Agents & Tool Calling", "Structured Output", "Streaming (SSE)", "Prompt & Context Design"]
   },
   {
     title: "Backend",
-    skills: ["Node.js", "Express.js", "Supabase"]
+    skills: ["Node.js", "Express.js", "Python", "FastAPI", "PostgreSQL", "MongoDB"]
   },
   {
-    title: "Database & Infra",
-    skills: ["Redis", "MongoDB", "Mongoose"]
+    title: "Data & Infra",
+    skills: ["Redis", "BullMQ", "Celery", "Docker", "Cloudflare R2", "Supabase"]
   },
   {
-    title: "Containerization",
-    skills: ["Docker"]
+    title: "Front-End",
+    skills: ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS"]
+  },
+  {
+    title: "Animation",
+    skills: ["Framer Motion", "GSAP", "CSS Transitions"]
   },
   {
     title: "Tools",
-    skills: ["Git", "GitHub", "Figma", "Vercel"]
-  },
-  {
-    title: "Currently Exploring",
-    skills: ["Groq AI", "Backend Development", "AI Engineering", "System Design"]
+    skills: ["Git", "GitHub", "Figma", "Vercel", "Paystack"]
   }
 ];
 
