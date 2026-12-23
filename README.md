@@ -1,73 +1,31 @@
-# React + TypeScript + Vite
+# Abraham Ayomiposi Oluwaniyi — Software Engineer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Software Engineer building full-stack products and AI systems — from Next.js interfaces to Node.js and Python APIs, queues, and agents that take real actions.
 
-Currently, two official plugins are available:
+Full-time student at Obafemi Awolowo University (OAU), studying Software Engineering. Looking for full-time junior roles — remote, on-site, or hybrid.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Live site:** https://abraham-dev-red.vercel.app/
+- **GitHub:** https://github.com/Abraham123-dev
 
-## React Compiler
+## Featured projects
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Braudle** — AI tutor built solo across frontend and backend. Turns uploaded PDFs and images into adaptive learning, with direct-to-Cloudflare R2 uploads, a BullMQ document processing pipeline, and Groq model routing. Live: https://braudle.vercel.app
+- **Voxy** — Agentic AI employee for African businesses. Grounded answers from real business data, server-authoritative orders, Paystack checkout, and multilingual text and voice in English, Nigerian Pidgin, Yoruba, Hausa, and Igbo. Live: https://voxyvoice.vercel.app
+- **Axis** — Payment infrastructure for AI agents: an authorization layer that lets autonomous agents spend money within strict transaction limits, budgets, merchant allowlists, and real-time audit trails. Live: https://useaxis.onrender.com
 
-## Expanding the ESLint configuration
+## This portfolio
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Built with React 19, TypeScript, Vite, and Tailwind CSS 4, with Framer Motion and GSAP for animation.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Run it locally
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Build for production:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run build
 ```
