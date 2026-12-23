@@ -5,7 +5,7 @@ const experiences = [
   {
     company: "Axile",
     type: "Ticketing & Event Management Platform",
-    role: "Front-End Engineer",
+    role: "Software Engineer",
     period: "Jan 2026 — Present",
     description: "Worked on a ticketing platform enabling event organizers to manage events, ticket sales, dashboards, and analytics. Focused on creating seamless user journeys and robust internal tooling.",
     link: "https://axile.ng",
