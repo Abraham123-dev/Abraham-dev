@@ -7,20 +7,20 @@ const skillGroups = [
     skills: ["Python", "TypeScript", "JavaScript", "SQL"]
   },
   {
-    title: "AI Systems",
-    skills: ["Groq", "RAG & Retrieval", "AI Agents & Tool Calling", "Structured Output", "Streaming (SSE)", "Prompt & Context Design"]
-  },
-  {
     title: "Backend",
     skills: ["Node.js", "Express.js", "FastAPI", "Prisma"]
+  },
+  {
+    title: "Front-End",
+    skills: ["React", "Next.js", "Tailwind CSS", "Zustand", "TanStack Query"]
   },
   {
     title: "Data & Infra",
     skills: ["PostgreSQL", "MongoDB", "Redis", "BullMQ", "Celery", "Docker", "Cloudflare R2", "Supabase"]
   },
   {
-    title: "Front-End",
-    skills: ["React", "Next.js", "Tailwind CSS", "Zustand", "TanStack Query"]
+    title: "AI Systems",
+    skills: ["Groq", "RAG & Retrieval", "AI Agents & Tool Calling", "Structured Output", "Streaming (SSE)", "Prompt & Context Design"]
   },
   {
     title: "Animation",
