@@ -41,7 +41,7 @@ export function Bio() {
             <FadeIn delay={0.5}>
               <div className="flex flex-col gap-8 md:gap-10 lg:gap-12 text-base sm:text-lg md:text-xl text-muted leading-relaxed text-balance font-light">
                 <p>
-                  I'm a Software Engineer building full-stack products and AI systems. I work across the stack — React and Next.js interfaces, Node.js and Python APIs, databases, queues, and the AI layer around them — and I enjoy turning ideas into products that people can actually use.
+                  I work across the whole stack — Next.js and React on the front, Node.js and Python on the back, Postgres and MongoDB underneath, with queues, caching, and AI on top — and I'm comfortable in the unglamorous parts too: writing the queries, fixing auth, chasing a bug through three layers, testing it, and pushing it live.
                 </p>
                 <p>
                   I built Braudle solo, across both frontend and backend: an AI tutor that turns uploaded PDFs and images into adaptive learning, with direct-to-storage uploads, a BullMQ document processing pipeline, and Groq model routing.
