@@ -12,15 +12,15 @@ const skillGroups = [
   },
   {
     title: "Backend",
-    skills: ["Node.js", "Express.js", "Python", "FastAPI", "PostgreSQL", "MongoDB"]
+    skills: ["Node.js", "Express.js", "FastAPI", "Prisma"]
   },
   {
     title: "Data & Infra",
-    skills: ["Redis", "BullMQ", "Celery", "Docker", "Cloudflare R2", "Supabase"]
+    skills: ["PostgreSQL", "MongoDB", "Redis", "BullMQ", "Celery", "Docker", "Cloudflare R2", "Supabase"]
   },
   {
     title: "Front-End",
-    skills: ["React", "Next.js", "TypeScript", "JavaScript", "Tailwind CSS"]
+    skills: ["React", "Next.js", "Tailwind CSS", "Zustand", "TanStack Query"]
   },
   {
     title: "Animation",
