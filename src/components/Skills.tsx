@@ -3,6 +3,10 @@ import { PageTransition } from "./PageTransition";
 
 const skillGroups = [
   {
+    title: "Languages",
+    skills: ["Python", "TypeScript", "JavaScript", "SQL"]
+  },
+  {
     title: "AI Systems",
     skills: ["Groq", "RAG & Retrieval", "AI Agents & Tool Calling", "Structured Output", "Streaming (SSE)", "Prompt & Context Design"]
   },
