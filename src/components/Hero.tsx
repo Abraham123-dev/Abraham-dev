@@ -24,21 +24,21 @@ export function Hero() {
             
             <FadeIn delay={0.4}>
               <h2 className="text-[9vw] sm:text-[7vw] md:text-[5.5vw] lg:text-[5.5rem] font-medium text-foreground/80 leading-none mb-8 md:mb-12 mt-2">
-                Front-End Engineer.
+                Software Engineer.
               </h2>
             </FadeIn>
             
             <FadeIn delay={0.5}>
               <p className="max-w-xl text-sm sm:text-base md:text-lg text-muted leading-relaxed mb-12 md:mb-16 text-balance pr-4 md:pr-8 lg:pr-0">
-                Abraham is a Front-End Engineer focused on building scalable, high-performance web applications using modern technologies. He is currently expanding into backend development and AI engineering for more context.
+                Abraham is a Software Engineer building full-stack products and AI systems — from Next.js interfaces to Node.js and Python APIs, queues, and agents that take real actions. Full-time student at OAU, looking for junior roles — remote, on-site, or hybrid.
               </p>
             </FadeIn>
             
             <FadeIn delay={0.6}>
               <div className="flex flex-wrap gap-4 md:gap-8 text-[10px] sm:text-xs font-mono tracking-widest text-muted/60 uppercase">
-                <span>Based in Nigeria,</span>
-                <span className="hidden sm:inline">•</span>
                 <span>Software Engineering</span>
+                <span className="hidden sm:inline">•</span>
+                <span>Open to Junior Roles</span>
               </div>
             </FadeIn>
           </div>
@@ -60,7 +60,7 @@ export function Hero() {
               </div>
               
               <p className="max-w-60 text-[10px] sm:text-xs font-mono text-muted uppercase tracking-widest leading-relaxed mt-6 md:mt-8 text-center md:text-right">
-                Building calm, scalable interfaces for product-led teams.
+                Building full-stack products and AI systems that work in production.
               </p>
             </FadeIn>
           </div>
