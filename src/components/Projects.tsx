@@ -6,8 +6,6 @@ import axisImg from "../assets/axis.png";
 import voxyImg from "../assets/voxy.png";
 import braudleImg from "../assets/braudle.png";
 import cdssImg from "../assets/CDSS.png";
-import adaImg from "../assets/ada.png";
-import tictactoeImg from "../assets/tictactoe.png";
 
 
 interface Project {
@@ -27,6 +25,30 @@ interface Project {
 
 const projects: Project[] = [
   {
+    title: "BRAUDLE",
+    category: "AI Education & Reasoning Platform",
+    roles: ["Solo Developer", "Full Stack Development", "AI Integration"],
+    type: "AI Learning Platform",
+    description: "A solo-built AI tutor that turns uploaded PDFs and images into adaptive learning. Direct-to-Cloudflare R2 presigned and multipart uploads, a BullMQ worker for extraction and OCR, and Groq model routing — Smart (llama-3.3-70b) for teaching and quizzes, Fast (llama-3.1-8b) for checks and summaries, and Vision for handwriting. Six learning modes, quizzes and flashcards, SSE streaming chat, Google OAuth and magic-link auth, with MongoDB and Redis caching.",
+    stack: ["Next.js", "TypeScript", "React", "Node.js", "Express", "MongoDB", "Redis", "BullMQ", "Groq", "Cloudflare R2", "Docker"],
+    isOngoing: true,
+    link: "https://braudle.vercel.app",
+    githubFrontend: "https://github.com/Abraham123-dev/braudle-frontend",
+    githubBackend: "https://github.com/Abraham123-dev/braudle-backend",
+    image: braudleImg
+  },
+  {
+    title: "Voxy",
+    category: "Agentic AI / Business Operations",
+    roles: ["Frontend Engineering", "Dashboard Architecture", "State Management"],
+    type: "Agentic AI Employee",
+    description: "An agentic AI employee for African businesses that talks to customers, recommends products, takes orders, and gets paid — in text or voice, in English, Nigerian Pidgin, Yoruba, Hausa, or Igbo. Answers are grounded only in the business's real, approved data, orders are server-authoritative in integer Kobo, and Paystack checkout is verified with HMAC webhook signatures. Voice uses Whisper for speech-to-text, with Groq (gpt-oss-120b) for reasoning and Neon Postgres with Prisma for data. I was Frontend/UX on the two-person team, building the business dashboard and customer experience.",
+    stack: ["Next.js", "TypeScript", "React", "Tailwind CSS", "TanStack Query", "Zustand", "Groq", "Paystack", "Prisma", "PostgreSQL"],
+    link: "https://voxyvoice.vercel.app",
+    github: "https://github.com/Abraham123-dev/Voxy-AI",
+    image: voxyImg
+  },
+  {
     title: "Axis",
     category: "Payment Infrastructure for AI Agents",
     roles: ["Frontend Engineering", "UI Architecture", "API Integration"],
@@ -38,28 +60,6 @@ const projects: Project[] = [
     image: axisImg
   },
   {
-    title: "Voxy",
-    category: "Agentic AI / Business Operations",
-    roles: ["Frontend Engineering", "Dashboard Architecture", "State Management"],
-    type: "Agentic AI Employee",
-    description: "An Agentic AI employee built for businesses to automate customer support, sales, taking orders, and operations across voice and text. Built the frontend application in collaboration with the backend team, engineering the business dashboard, managing complex server-state synchronization with TanStack Query, and implementing reliable API communication layers with the underlying agentic AI systems.",
-    stack: ["Next.js", "TypeScript", "React", "Tailwind CSS", "TanStack Query", "AI Integration"],
-    link: "https://voxyvoice.vercel.app",
-    github: undefined,
-    image: voxyImg
-  },
-  {
-    title: "BRAUDLE",
-    category: "AI Education & Reasoning Platform",
-    roles: ["Solo Developer", "Full Stack Development", "AI Integration"],
-    type: "AI Learning Platform",
-    description: "An AI-powered learning platform built to help students master challenging concepts and systematically improve their reasoning skills. Built as a solo developer across both frontend and backend—implementing asynchronous document processing pipelines with Redis background worker queues, LLM integrations, and interactive student learning interfaces.",
-    stack: ["Next.js", "TypeScript", "React", "Node.js", "Express", "MongoDB", "Redis", "AI Integration"],
-    isOngoing: true,
-    link: "https://braudle.vercel.app",
-    image: braudleImg
-  },
-  {
     title: "CDSS",
     category: "HealthTech / SaaS",
     roles: ["Dashboard Engineering", "System Architecture", "State Management"],
@@ -69,28 +69,6 @@ const projects: Project[] = [
     link: "https://cdss.samkiel.dev",
     github: "https://github.com/Abraham123-dev/CDSS",
     image: cdssImg
-  },
-  {
-    title: "Ada (Clone)",
-    category: "UI Engineering / Motion",
-    roles: ["Motion Architecture", "UI Implementation"],
-    type: "High-Fidelity Replica",
-    description: "Engineered a pixel-perfect clone of the Ada.cx landing page, focusing on replicating the premium brand's aesthetic. I orchestrated complex scroll-triggered sequences using GSAP and built fluid micro-interactions with Framer Motion, resulting in a high-performance replica that mirrors the original platform's sophisticated user experience.",
-    stack: ["React", "GSAP", "Framer Motion", "TypeScript", "Tailwind CSS"],
-    link: "https://ada-cl.vercel.app/",
-    github: undefined,
-    image: adaImg
-  },
-  {
-    title: "Tic Tac Toe (Twist)",
-    category: "AI Game / Web App",
-    roles: ["AI Logic Development", "Game Mechanics Engineering", "Front-End Implementation"],
-    type: "Web Game",
-    description: "Engineered a unique web-based Tic Tac Toe game, introducing a custom rule set that challenges traditional gameplay. I developed a smart, adaptive AI logic designed to dynamically strategize and respond to the game's novel mechanics, providing a challenging and engaging experience for players.",
-    stack: ["React", "JavaScript", "AI Logic", "Game Development"],
-    link: "https://tic-tac-toe-ruby-alpha.vercel.app/",
-    github: undefined,
-    image: tictactoeImg
   },
 ];
 
