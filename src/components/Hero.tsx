@@ -30,7 +30,7 @@ export function Hero() {
             
             <FadeIn delay={0.5}>
               <p className="max-w-xl text-sm sm:text-base md:text-lg text-muted leading-relaxed mb-12 md:mb-16 text-balance pr-4 md:pr-8 lg:pr-0">
-                Abraham is a Software Engineer building full-stack products and AI systems — from Next.js interfaces to Node.js and Python APIs, queues, and agents that take real actions. Full-time student at OAU, looking for junior roles — remote, on-site, or hybrid.
+                I build software that people actually use. Braudle, Voxy, and Axis are full-stack products and AI systems I designed, shipped, and checked — not demos.
               </p>
             </FadeIn>
             
