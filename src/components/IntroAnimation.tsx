@@ -6,11 +6,9 @@ interface IntroAnimationProps {
   onComplete: () => void;
 }
 
-const LETTERS = ['A', 'b', 'r', 'a', 'h', 'a', 'm'];
-
 export function IntroAnimation({ onComplete }: IntroAnimationProps) {
   const containerRef = useRef<HTMLDivElement>(null);
-  const lettersRef = useRef<HTMLSpanElement[]>([]);
+  const abrahamRef = useRef<HTMLDivElement>(null);
   const jasonRef = useRef<HTMLDivElement>(null);
   const ringRef = useRef<HTMLDivElement>(null);
   const devRef = useRef<HTMLSpanElement>(null);
@@ -31,26 +29,21 @@ export function IntroAnimation({ onComplete }: IntroAnimationProps) {
       });
 
       // Initial states are set before the user ever sees the screen.
-      // Letters start spread apart and faded; Jason, ring and "dev/" are hidden.
-      gsap.set(lettersRef.current, (i: number) => ({
-        opacity: 0,
-        x: (i - 3) * 48,
-        y: 24,
-      }));
+      // "Abraham" just appears — no letters coming together.
+      // Jason, ring and "dev/" are hidden.
+      gsap.set(abrahamRef.current, { opacity: 0 });
       gsap.set(jasonRef.current, { opacity: 0, scale: 0.8, y: 20 });
       gsap.set(ringRef.current, { opacity: 0, scale: 0.9, rotation: 0 });
       gsap.set(devRef.current, { opacity: 0, y: 12 });
 
-      // 1. 0.0–0.8s: the letters of "Abraham" come together into the name
-      tl.to(lettersRef.current, {
+      // 1. 0.0–0.8s: "Abraham" just appears
+      tl.to(abrahamRef.current, {
         opacity: 1,
-        x: 0,
-        y: 0,
         duration: 0.8,
-        stagger: 0.05,
-        ease: "expo.out",
+        ease: "power2.out",
       }, 0)
-      // 2. 0.8–1.8s: Jason fades and scales in, on the black — no white borders
+      // 2. 0.8–1.8s: Jason fades and scales in — no frame, no background,
+      // the whole black intro is the background
       .to(jasonRef.current, {
         opacity: 1,
         scale: 1,
@@ -101,22 +94,16 @@ export function IntroAnimation({ onComplete }: IntroAnimationProps) {
       ref={containerRef}
       className="fixed inset-0 z-[100] bg-background flex flex-col items-center justify-center gap-8 overflow-hidden"
     >
-      {/* "Abraham" — letters come together */}
-      <div className="flex items-center justify-center text-[16vw] sm:text-[14vw] md:text-[11vw] lg:text-[9rem] font-bold tracking-tighter leading-none font-sans">
-        {LETTERS.map((letter, i) => (
-          <span
-            key={i}
-            ref={(el) => {
-              if (el) lettersRef.current[i] = el;
-            }}
-            className="inline-block text-foreground will-change-transform"
-          >
-            {letter}
-          </span>
-        ))}
+      {/* "Abraham" — just appears */}
+      <div
+        ref={abrahamRef}
+        className="flex items-center justify-center text-[16vw] sm:text-[14vw] md:text-[11vw] lg:text-[9rem] font-bold tracking-tighter leading-none font-sans text-foreground will-change-transform"
+      >
+        Abraham
       </div>
 
-      {/* Jason the croissant on a MacBook — rounded frame, no border, no white */}
+      {/* Jason the croissant pressing the MacBook — no frame, no background,
+          just the image itself, on the black intro background */}
       <div
         ref={jasonRef}
         className="relative w-56 h-56 md:w-72 md:h-72 will-change-transform"
@@ -126,13 +113,11 @@ export function IntroAnimation({ onComplete }: IntroAnimationProps) {
           ref={ringRef}
           className="absolute -inset-2 rounded-3xl border-2 border-foreground/10 border-t-accent will-change-transform pointer-events-none"
         />
-        <div className="w-full h-full rounded-3xl overflow-hidden bg-background">
-          <img
-            src={jasonImg}
-            alt="Jason the croissant sitting on a MacBook"
-            className="object-cover w-full h-full"
-          />
-        </div>
+        <img
+          src={jasonImg}
+          alt="Jason the croissant pressing the keys on a MacBook"
+          className="object-cover w-full h-full"
+        />
       </div>
 
       {/* "dev/" in accent */}
