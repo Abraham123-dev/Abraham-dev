@@ -41,16 +41,19 @@ export function Bio() {
             <FadeIn delay={0.5}>
               <div className="flex flex-col gap-8 md:gap-10 lg:gap-12 text-base sm:text-lg md:text-xl text-muted leading-relaxed text-balance font-light">
                 <p>
-                  I'm a Software Engineer focused on frontend development, with over a year of experience building and shipping web products. I mainly work with React, Next.js, and TypeScript, and I enjoy turning ideas into products that people can actually use.
+                  I'm a Software Engineer building full-stack products and AI systems. I work across the stack — React and Next.js interfaces, Node.js and Python APIs, databases, queues, and the AI layer around them — and I enjoy turning ideas into products that people can actually use.
                 </p>
                 <p>
-                  I've worked on real products across ticketing, AI, payments, and education. At Axile, I worked on a ticketing platform using React, Next.js, and TypeScript, contributing to a product that went on to generate revenue. I've also built Voxy, an agentic AI employee for businesses, Axis, payment infrastructure for AI agents, and Braudle, an AI-powered learning platform.
+                  I built Braudle solo, across both frontend and backend: an AI tutor that turns uploaded PDFs and images into adaptive learning, with direct-to-storage uploads, a BullMQ document processing pipeline, and Groq model routing. I also built Voxy, an agentic AI employee for businesses, and Axis, payment infrastructure for AI agents.
                 </p>
                 <p>
-                  I enjoy working through problems beyond just writing code — from building responsive interfaces and reusable components to integrating APIs and figuring out how a feature should work from the user's perspective. I care about writing clean, maintainable code and building things that are useful, not just technically impressive.
+                  I've worked on real products across ticketing, AI, payments, health, and education. At Axile, I worked on a ticketing platform using React, Next.js, and TypeScript. I also engineered a Clinical Decision Support System (CDSS) deployed at a clinic in OAU.
                 </p>
                 <p>
-                  I'm currently deepening my skills in backend development and AI engineering because I want to become a more complete engineer and eventually build products across the stack.
+                  I enjoy working through problems beyond just writing code — from building responsive interfaces and reusable components to integrating APIs, designing systems, and figuring out how a feature should work from the user's perspective. I care about writing clean, maintainable code and building things that are useful, not just technically impressive.
+                </p>
+                <p>
+                  I'm a full-time student at Obafemi Awolowo University (OAU), studying Software Engineering, and I'm looking for full-time junior roles — remote, on-site, or hybrid.
                 </p>
               </div>
             </FadeIn>
@@ -60,17 +63,17 @@ export function Bio() {
                 <div>
                   <h4 className="text-[10px] sm:text-xs font-mono tracking-widest text-foreground uppercase mb-5">Core Focus</h4>
                   <ul className="text-sm md:text-base text-muted flex flex-col gap-3 text-balance">
-                    <li>UI Architecture</li>
-                    <li>Design Systems</li>
-                    <li>Performance Optimization</li>
+                    <li>Full-Stack Development</li>
+                    <li>AI Systems &amp; Agents</li>
+                    <li>API &amp; System Design</li>
                   </ul>
                 </div>
                 <div>
                   <h4 className="text-[10px] sm:text-xs font-mono tracking-widest text-foreground uppercase mb-5">Current Pursuits</h4>
                   <ul className="text-sm md:text-base text-muted flex flex-col gap-3 text-balance">
-                    <li>Backend Architecture</li>
-                    <li>AI Integration</li>
-                    <li>System Design</li>
+                    <li>RAG &amp; Retrieval</li>
+                    <li>Agent Evals &amp; Reliability</li>
+                    <li>Production AI Systems</li>
                   </ul>
                 </div>
               </div>
