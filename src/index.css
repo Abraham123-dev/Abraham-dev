@@ -27,16 +27,32 @@
     @apply bg-background text-foreground antialiased selection:bg-accent selection:text-accent-foreground font-sans;
     background-color: var(--color-background);
     color: var(--color-foreground);
+    overflow-x: clip;
+    overscroll-behavior-y: none;
   }
+
+  ::-webkit-scrollbar { width: 10px; }
+  ::-webkit-scrollbar-track { background: #050505; }
+  ::-webkit-scrollbar-thumb { background: #262626; border-radius: 999px; border: 2px solid #050505; }
+  ::-webkit-scrollbar-thumb:hover { background: #404040; }
+  * { scrollbar-color: #262626 #050505; scrollbar-width: thin; }
   
   /* Smooth scrolling for anchor links */
   html {
     scroll-behavior: smooth;
+    background-color: var(--color-background);
+    color-scheme: dark;
+    overflow-x: clip;
   }
 
   /* Optional: Ensure fonts look crisp */
   * {
     @apply border-white/10;
+  }
+
+  #root {
+    background-color: var(--color-background);
+    overflow-x: clip;
   }
 }
 
