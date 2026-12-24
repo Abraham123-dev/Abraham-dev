@@ -29,7 +29,7 @@ const projects: Project[] = [
     category: "AI Education & Reasoning Platform",
     roles: ["Solo Developer", "Full Stack Development", "AI Integration"],
     type: "AI Learning Platform",
-    description: "A solo-built AI tutor that turns uploaded PDFs and images into adaptive learning. Direct-to-Cloudflare R2 presigned and multipart uploads, a BullMQ worker for extraction and OCR, and Groq model routing — Smart (llama-3.3-70b) for teaching and quizzes, Fast (llama-3.1-8b) for checks and summaries, and Vision for handwriting. Six learning modes, quizzes and flashcards, SSE streaming chat, Google OAuth and magic-link auth, with MongoDB and Redis caching.",
+    description: "A solo-built AI tutor that turns your PDFs and images into a study partner. Upload a lecture note and it explains it, quizzes you, makes flashcards, and chats with you about what is inside — in six different learning modes. Built with Next.js, Node.js, and Groq.",
     stack: ["Next.js", "TypeScript", "React", "Node.js", "Express", "MongoDB", "Redis", "BullMQ", "Groq", "Cloudflare R2", "Docker"],
     isOngoing: true,
     link: "https://braudle.vercel.app",
