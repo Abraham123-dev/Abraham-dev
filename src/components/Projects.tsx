@@ -2,6 +2,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { FadeIn } from "./FadeIn";
 import { PageTransition } from "./PageTransition";
+import { ProjectBrowserFrame } from "./ProjectBrowserFrame";
 import axisImg from "../assets/axis.png";
 import voxyImg from "../assets/voxy.png";
 import braudleImg from "../assets/braudle.png";
@@ -196,14 +197,7 @@ export function Projects() {
                           </div>
 
                           <div className="lg:col-span-7 order-1 lg:order-2">
-                            <div className="w-full aspect-[16/10] bg-[#111] rounded-2xl overflow-hidden relative group shadow-2xl">
-                              <img 
-                                src={project.image} 
-                                alt={`${project.title} preview`} 
-                                className="object-cover w-full h-full transition-transform duration-1000 group-hover:scale-105 opacity-80 group-hover:opacity-100" 
-                              />
-                              <div className="absolute inset-0 ring-1 ring-inset ring-white/10 rounded-2xl pointer-events-none"></div>
-                            </div>
+                            <ProjectBrowserFrame image={project.image} alt={`${project.title} preview`} url={project.link} />
                           </div>
                         </div>
                       </motion.div>
